@@ -16,6 +16,10 @@ People: Fredrik
 * Generic-ify linear algebra
 * Sparse linear algebra
 
+# p-adic, q-adic
+
+* more functionality?
+
 # Interfaces
 
 People: Fredrik
@@ -23,6 +27,7 @@ People: Fredrik
 * Python-FLINT
 * Sage
 * Nemo
+* Haskell
 * Can we have more code reuse, testing?
 
 # Tuning, portability
