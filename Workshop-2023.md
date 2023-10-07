@@ -21,6 +21,8 @@ People: Fredrik
 People: Hartmut?
 
 * more functionality?
+* Error bounds
+* Centered representation
 
 # Interfaces
 
