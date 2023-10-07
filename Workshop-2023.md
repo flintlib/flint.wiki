@@ -16,7 +16,9 @@ People: Fredrik
 * Generic-ify linear algebra
 * Sparse linear algebra
 
-# p-adic, q-adic
+# p-adics, q-adics
+
+People: Hartmut?
 
 * more functionality?
 
