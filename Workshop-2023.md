@@ -50,3 +50,7 @@ People: Fredrik
 * FFT matrix multiplication
 * Fallback nmod FFT code
 * Generic FFT code (port Pascal's acb code?)
+
+# Remote Availability
+David Einstein After 1300 CET.  Proofreading documentation and adding undocumented functions, python-flint, sage, and anything else as needed.
+
