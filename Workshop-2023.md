@@ -113,3 +113,4 @@ Vincent Delecroix
 - Monday 09:00 - 12:00
 - Tuesday 09:00 - 12:00
 - Wednesday 09:00 - 17:00
+- Thursday 09:00 - 12:00
