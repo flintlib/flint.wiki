@@ -1,5 +1,9 @@
 Workshop Homepage: https://flintlib.github.io/workshop2023.html
 
+# Zulip chat
+
+https://sagemath.zulipchat.com/#narrow/stream/408539-flint
+
 # Schedule
 
 
