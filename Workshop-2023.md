@@ -50,7 +50,7 @@ People: Fredrik, Joel
 
 ## Linear algebra
 
-People: Fredrik, Vincent
+People: Fredrik, Vincent, Vincent N.
 
 * Tuning HNF, other functions over Z
 * Generic-ify linear algebra
@@ -86,7 +86,7 @@ People: Fredrik
 
 ## FFTs
 
-People: Fredrik
+People: Fredrik, Vincent N.
 
 * Continue to review/cleanup/document fft_small
 * Add more helper functions (invariant multiplication, etc.)
