@@ -2,28 +2,29 @@ Workshop Homepage: https://flintlib.github.io/workshop2023.html
 
 # Schedule
 
-Monday:
+
+**Monday**
 - 09:30: work session
 - 12:30: lunch
 - 13:30: work session
 
-Tuesday:
+**Tuesday**
 - 09:00: work session
 - 12:15: group photo
 - 12:30: lunch
 - 14:00: work session
 
-Wednesday:
+**Wednesday**
 - 09:00: work session
 - 12:30: lunch
 - 14:00: work session
 
-Thursday:
+**Thursday**
 - 09:00: work session
 - 12:30: lunch
 - 14:00: work session
 
-Friday:
+**Friday**
 - 09:00: work session
 - 12:30: lunch
 - 14:00: work session
