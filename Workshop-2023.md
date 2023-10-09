@@ -9,28 +9,28 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 **Monday**
 - 09:30: work session
-- 12:30: lunch
+- 12:30: lunch (see [food options below](#food))
 - 13:30: work session
 
 **Tuesday**
 - 09:00: work session
 - 12:15: group photo
-- 12:30: lunch
+- 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
 **Wednesday**
 - 09:00: work session
-- 12:30: lunch
+- 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
 **Thursday**
 - 09:00: work session
-- 12:30: lunch
+- 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
 **Friday**
 - 09:00: work session
-- 12:30: lunch
+- 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
 
@@ -88,6 +88,22 @@ People: Fredrik
 * FFT matrix multiplication
 * Fallback nmod FFT code
 * Generic FFT code (port Pascal's acb code?)
+
+
+# Miscellaneous
+
+## Food
+
+There are multiple options for getting food on and near the campus:
+- On the [campus map](https://rptu.de/fileadmin/prum/02_Downloads/Lageplan/RPTU_Lageplan_KL__August_2023.pdf):
+  - building 36 is right across the math building and has a bistro serving vegetarin and vegan cold meals and usually one warm dish 
+  - building 30 is the main Mensa with multiple meals, see <https://www.mensa-kl.de>
+    - unfortunately this requires a "Mensa card" -- guest cards are available at the entrance, though
+  - building 7 is the [Restaurant “Sommerhaus”](https://www.restaurant-sommerhaus.com)
+  - building 27 is the [Restaurant “UNIQUE”](https://unique-kl.de)
+  - there is a Döner (also with Vegtarian options) within 10 minutes walking distance to the east of the university (also a Pizza place?)
+  - there is a “LIDL” supermarket within 6 minutes walking distance to the southwest of the university
+  - there is a bakery “Barbarossa Bäckerei” within 15 minutes walking distance to the north of the university
 
 ## Remote Availability
 
