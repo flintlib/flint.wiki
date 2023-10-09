@@ -10,11 +10,12 @@ People: Fredrik
 
 # Linear algebra
 
-People: Fredrik
+People: Fredrik, Vincent
 
 * Tuning HNF, other functions over Z
 * Generic-ify linear algebra
 * Sparse linear algebra
+* Linear algebra over number fields / order
 
 # p-adics, q-adics
 
@@ -26,13 +27,14 @@ People: Hartmut?
 
 # Interfaces
 
-People: Fredrik
+People: Fredrik, Vincent
 
 * Python-FLINT
 * Sage
 * Nemo
 * Haskell
 * Can we have more code reuse, testing?
+* Auto-generation (eg as [cypari2](https://github.com/sagemath/cypari2))? Generic wrapper ([cppyy](https://cppyy.readthedocs.io/en/latest/))?
 
 # Tuning, portability
 
@@ -52,5 +54,10 @@ People: Fredrik
 * Generic FFT code (port Pascal's acb code?)
 
 # Remote Availability
+
 David Einstein After 1300 CET.  Proofreading documentation and adding undocumented functions, python-flint, sage, and anything else as needed.
 
+Vincent Delecroix
+- Monday 09:00 - 12:00
+- Tuesday 09:00 - 12:00
+- Wednesday 09:00 - 17:00
