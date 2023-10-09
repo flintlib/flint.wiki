@@ -11,17 +11,21 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 - 09:30: work session
 - 12:30: lunch (see [food options below](#food))
 - 13:30: work session
+- 14:30: FFT discussion
 
 **Tuesday**
 - 09:00: work session
+- 10:00: linear algebra discussion
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
+- 14:30: generics discussion
 
 **Wednesday**
 - 09:00: work session
 - 12:15: group photo
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
+- 14:30: p-adics discussion
 
 **Thursday**
 - 09:00: work session
