@@ -50,7 +50,7 @@ People: Fredrik, Joel
 
 ## Linear algebra
 
-People: Fredrik, Vincent, Vincent N.
+People: Fredrik, Vincent D., Vincent N.
 
 * Tuning HNF, other functions over Z
 * Generic-ify linear algebra
@@ -67,7 +67,7 @@ People: Hartmut?
 
 ## Interfaces
 
-People: Fredrik, Vincent, Joel
+People: Fredrik, Vincent D., Joel
 
 * Python-FLINT
 * Sage
