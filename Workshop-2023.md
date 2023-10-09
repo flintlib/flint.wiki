@@ -42,7 +42,7 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 ## Final 3.0 release
 
-People: Fredrik
+People: Fredrik, Joel
 
 * Distribute autofiles?
 * Any additional bugfixes
@@ -67,7 +67,7 @@ People: Hartmut?
 
 ## Interfaces
 
-People: Fredrik, Vincent
+People: Fredrik, Vincent, Joel
 
 * Python-FLINT
 * Sage
@@ -75,6 +75,7 @@ People: Fredrik, Vincent
 * Haskell
 * Can we have more code reuse, testing?
 * Auto-generation (eg as [cypari2](https://github.com/sagemath/cypari2))? Generic wrapper ([cppyy](https://cppyy.readthedocs.io/en/latest/))?
+* Prepare [Arblib.jl](https://github.com/kalmarek/Arblib.jl) for 1.0
 
 ## Tuning, portability
 
