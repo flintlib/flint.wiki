@@ -96,8 +96,8 @@ People: Fredrik
 
 There are multiple options for getting food on and near the campus:
 - On the [campus map](https://rptu.de/fileadmin/prum/02_Downloads/Lageplan/RPTU_Lageplan_KL__August_2023.pdf):
-  - building 36 is right across the math building and has a bistro serving vegetarin and vegan cold meals and usually one warm dish 
-  - building 30 is the main Mensa with multiple meals, see <https://www.mensa-kl.de>
+  - building 36 is right across the math building and has a bistro serving vegetarian and vegan cold meals and usually one warm dish  ([menu](https://www.studierendenwerk-kaiserslautern.de/en/food/menus) here, but you have to select "Bistro 436" manually; for german speakers see also <https://www.mensa-kl.de>)
+  - building 30 is the main Mensa with multiple meals ([menu](https://www.studierendenwerk-kaiserslautern.de/en/food/menus) here; for german speakers see also <https://www.mensa-kl.de>)
     - unfortunately this requires a "Mensa card" -- guest cards are available at the entrance, though
   - building 7 is the [Restaurant “Sommerhaus”](https://www.restaurant-sommerhaus.com)
   - building 27 is the [Restaurant “UNIQUE”](https://unique-kl.de)
