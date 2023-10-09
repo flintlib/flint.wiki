@@ -14,12 +14,12 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 **Tuesday**
 - 09:00: work session
-- 12:15: group photo
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
 **Wednesday**
 - 09:00: work session
+- 12:15: group photo
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
