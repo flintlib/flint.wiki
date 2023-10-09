@@ -1,6 +1,12 @@
-https://flintlib.github.io/workshop2023.html
+Workshop Homepage: https://flintlib.github.io/workshop2023.html
 
-# Final 3.0 release
+# Schedule
+
+TODO
+
+# Possible Topics
+
+## Final 3.0 release
 
 People: Fredrik
 
@@ -8,7 +14,7 @@ People: Fredrik
 * Any additional bugfixes
 * Documentation proofreading
 
-# Linear algebra
+## Linear algebra
 
 People: Fredrik, Vincent
 
@@ -17,7 +23,7 @@ People: Fredrik, Vincent
 * Sparse linear algebra
 * Linear algebra over number fields / order
 
-# p-adics, q-adics
+## p-adics, q-adics
 
 People: Hartmut?
 
@@ -25,7 +31,7 @@ People: Hartmut?
 * Error bounds
 * Centered representation
 
-# Interfaces
+## Interfaces
 
 People: Fredrik, Vincent
 
@@ -36,14 +42,14 @@ People: Fredrik, Vincent
 * Can we have more code reuse, testing?
 * Auto-generation (eg as [cypari2](https://github.com/sagemath/cypari2))? Generic wrapper ([cppyy](https://cppyy.readthedocs.io/en/latest/))?
 
-# Tuning, portability
+## Tuning, portability
 
 People: Fredrik
 
 * How should we tune FLINT for various architectures?
 * How to handle different instruction sets (AVX2, etc.)
 
-# FFTs
+## FFTs
 
 People: Fredrik
 
@@ -53,7 +59,7 @@ People: Fredrik
 * Fallback nmod FFT code
 * Generic FFT code (port Pascal's acb code?)
 
-# Remote Availability
+## Remote Availability
 
 David Einstein After 1300 CET.  Proofreading documentation and adding undocumented functions, python-flint, sage, and anything else as needed.
 
