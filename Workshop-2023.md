@@ -42,9 +42,9 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 ## Final 3.0 release
 
-People: Fredrik, Joel
+People: Fredrik, Joel, Max
 
-* Distribute autofiles?
+* Distribute autofiles? -> [PR #1449](https://github.com/flintlib/flint/pull/1449)
 * Any additional bugfixes
 * Documentation proofreading
 
