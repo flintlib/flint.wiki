@@ -31,6 +31,7 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 - 09:00: work session
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
+- 15:00 or 17:30 (tbd): discussion about FFTs and matrix multiplication (with Eric Schost on video)
 
 **Friday**
 - 09:00: work session
