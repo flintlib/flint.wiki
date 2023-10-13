@@ -35,6 +35,7 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 **Friday**
 - 09:00: work session
+- 10:30: Haskell presentation (Hartmut)
 - 12:30: lunch (see [food options below](#food))
 - 14:00: work session
 
