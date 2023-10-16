@@ -1,5 +1,9 @@
 Workshop Homepage: https://flintlib.github.io/workshop2023.html
 
+# Summary report
+
+https://fredrikj.net/blog/2023/10/kaiserslautern-flint-meeting-report/
+
 # Zulip chat
 
 https://sagemath.zulipchat.com/#narrow/stream/408539-flint
