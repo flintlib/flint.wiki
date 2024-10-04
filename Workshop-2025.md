@@ -1,4 +1,4 @@
-*Currently under development. Date to be determined.*
+*Tentatively Jan 27­–31, 2025. Currently under development. Date to be confirmed.*
 
 # Zulip chat
 
