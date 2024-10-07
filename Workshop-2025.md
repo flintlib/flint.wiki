@@ -1,4 +1,6 @@
-*Tentatively Jan 27­–31, 2025. Currently under development. Date to be confirmed.*
+*January 27­–31, 2025*
+
+https://flintlib.github.io/workshop2025.html
 
 # Zulip chat
 
