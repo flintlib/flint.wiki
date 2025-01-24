@@ -19,3 +19,10 @@ People: Albin, ...
 - One of our CI runners currently checks parts of FLINT for an extended list of warnings. Extend this check to cover the whole of FLINT.
 
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
+
+## New features
+
+Some ideas for self-contained new features that could reasonably be implemented during the workshop:
+
+* Quasilinear power series composition (#1911)
+* Factoring over number fields (#1601)
