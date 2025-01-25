@@ -24,5 +24,6 @@ People: Albin, ...
 
 Some ideas for self-contained new features that could reasonably be implemented during the workshop:
 
+* Sparse linear algebra (rebase PR from last workshop, #1845)
 * Quasilinear power series composition (#1911)
 * Factoring over number fields (#1601)
