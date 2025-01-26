@@ -20,6 +20,13 @@ People: Albin, ...
 
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
 
+## Linear ODEs, D-finite functions
+
+People: Marc
+
+- Discuss and continue WIP in #2186
+- More generally #1881
+
 ## New features
 
 Some ideas for self-contained new features that could reasonably be implemented during the workshop:
