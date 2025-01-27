@@ -20,11 +20,15 @@ People: Albin, ...
 
 ## Interfaces
 
-People: Albin, Fredrik, ...
+People: Albin, Fredrik, Lars, ...
 
 - Sage interface
 
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
+
+- Upstream issues / missing functions found in Nemo.jl; remove workarounds there for things have been fixed already
+  - https://github.com/Nemocas/Nemo.jl/pull/1996
+  - https://github.com/flintlib/flint/pull/2189
 
 ## Linear ODEs, D-finite functions
 
