@@ -28,7 +28,7 @@ People: Albin, Fredrik, ...
 
 ## Linear ODEs, D-finite functions
 
-People: Marc, Fredrik
+People: Marc, Fredrik, Ricardo
 
 - Discuss and continue WIP in #2186
 - More generally #1881
