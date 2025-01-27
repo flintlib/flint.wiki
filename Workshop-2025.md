@@ -22,10 +22,16 @@ People: Albin, ...
 
 ## Linear ODEs, D-finite functions
 
-People: Marc
+People: Marc, Fredrik
 
 - Discuss and continue WIP in #2186
 - More generally #1881
+
+## Theta functions
+
+People: Jean, Fredrik
+
+- Review #2182
 
 ## New features
 
