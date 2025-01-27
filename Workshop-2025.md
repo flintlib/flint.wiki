@@ -27,8 +27,9 @@ People: Albin, Fredrik, Lars, ...
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
 
 - Upstream issues / missing functions found in Nemo.jl; remove workarounds there for things have been fixed already
-  - https://github.com/Nemocas/Nemo.jl/pull/1996
-  - https://github.com/flintlib/flint/pull/2189
+  - https://github.com/Nemocas/Nemo.jl/pull/1996: Remove workaround for https://github.com/flintlib/flint/pull/1261.
+  - https://github.com/Nemocas/Nemo.jl/pull/1997: Slightly improve performance of `fq_default` ctx type distinctions.
+  - https://github.com/flintlib/flint/pull/2189: Add `fmpz_mod_mat_pow`
 
 ## Linear ODEs, D-finite functions
 
