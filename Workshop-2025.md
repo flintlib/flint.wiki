@@ -18,6 +18,12 @@ People: Albin, ...
 
 - One of our CI runners currently checks parts of FLINT for an extended list of warnings. Extend this check to cover the whole of FLINT.
 
+## Interfaces
+
+People: Albin, Fredrik, ...
+
+- Sage interface
+
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
 
 ## Linear ODEs, D-finite functions
