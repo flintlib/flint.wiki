@@ -31,6 +31,8 @@ People: Albin, Fredrik, Lars, ...
   - https://github.com/Nemocas/Nemo.jl/pull/1997: Slightly improve performance of `fq_default` ctx type distinctions.
   - https://github.com/flintlib/flint/pull/2189: Add `fmpz_mod_mat_pow`
 
+- Work on interface for `nfloat` in Arblib.jl https://github.com/flintlib/flint/issues/2184
+
 ## Linear ODEs, D-finite functions
 
 People: Marc, Fredrik, Ricardo
