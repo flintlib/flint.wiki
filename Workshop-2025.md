@@ -33,6 +33,7 @@ People: Albin, Fredrik, Lars, ...
   - [Nemo.jl#2005](https://github.com/Nemocas/Nemo.jl/pull/2005): Improve `^(::ZZModMatrix, ::Int)` using [flint#2189](https://github.com/flintlib/flint/pull/2189).
   - [Nemo.jl#2006](https://github.com/Nemocas/Nemo.jl/pull/2006): Remove workaround for [flint#2102](https://github.com/flintlib/flint/pull/2102).
   - [Nemo.jl#2007](https://github.com/Nemocas/Nemo.jl/pull/2007): Add `lu(::ZZModMatrix)`.
+  - [Nemo.jl#2008](https://github.com/Nemocas/Nemo.jl/pull/2008): Deduplicate finalizers for FLINT objects.
 
 - Work on interface for `nfloat` in Arblib.jl https://github.com/flintlib/flint/issues/2184
 
