@@ -26,10 +26,13 @@ People: Albin, Fredrik, Lars, ...
 
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
 
-- Upstream issues / missing functions found in Nemo.jl; remove workarounds there for things have been fixed already
-  - https://github.com/Nemocas/Nemo.jl/pull/1996: Remove workaround for https://github.com/flintlib/flint/pull/1261.
-  - https://github.com/Nemocas/Nemo.jl/pull/1997: Slightly improve performance of `fq_default` ctx type distinctions.
-  - https://github.com/flintlib/flint/pull/2189: Add `fmpz_mod_mat_pow`
+- Upstream issues / missing functions found in Nemo.jl; remove workarounds there for things that have been fixed already
+  - [Nemo.jl#1966](https://github.com/Nemocas/Nemo.jl/pull/1996): Remove workaround for [flint#1261](https://github.com/flintlib/flint/pull/1261).
+  - [Nemo.jl#1997](https://github.com/Nemocas/Nemo.jl/pull/1997): Slightly improve performance of `fq_default` ctx type distinctions.
+  - [Nemo.jl#2004](https://github.com/Nemocas/Nemo.jl/pull/2004): Simplify `transpose(::FqMatrix)` using [flint#2203](https://github.com/flintlib/flint/pull/2189).
+  - [Nemo.jl#2005](https://github.com/Nemocas/Nemo.jl/pull/2005): Improve `^(::ZZModMatrix, ::Int)` using [flint#2189](https://github.com/flintlib/flint/pull/2189).
+  - [Nemo.jl#2006](https://github.com/Nemocas/Nemo.jl/pull/2006): Remove workaround for [flint#2102](https://github.com/flintlib/flint/pull/2102).
+  - [Nemo.jl#2007](https://github.com/Nemocas/Nemo.jl/pull/2007): Add `lu(::ZZModMatrix)`.
 
 - Work on interface for `nfloat` in Arblib.jl https://github.com/flintlib/flint/issues/2184
 
