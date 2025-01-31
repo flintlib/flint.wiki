@@ -20,7 +20,7 @@ People: Albin, ...
 
 ## Interfaces
 
-People: Albin, Fredrik, Lars, ...
+People: Albin, Fredrik, Lars, Tom, ...
 
 - Sage interface
 
@@ -39,6 +39,10 @@ People: Albin, Fredrik, Lars, ...
     - [Nemo.jl#2010](https://github.com/Nemocas/Nemo.jl/pull/2010): Generate julia struct definitions from FLINT headers (automated). These are not used anywhere.
 
 - Work on interface for `nfloat` in Arblib.jl https://github.com/flintlib/flint/issues/2184
+
+- Improve the Generics interface in python-flint:
+  - https://github.com/flintlib/python-flint/pull/255
+  - https://github.com/flintlib/python-flint/pull/256
 
 ## Linear ODEs, D-finite functions
 
