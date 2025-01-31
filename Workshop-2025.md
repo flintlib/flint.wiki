@@ -8,15 +8,16 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 # Possible topics
 
-## More streamlining of FLINT
+## Streamlining, automating and maintaining FLINT
 
-People: Albin, ...
+People: Albin
 
-- Continuing on Edgar's work, check that each entry in header files has a corresponding docstring. Automate this and integrate into our CI.
-
-- Add a runner for checking documentation format.
-
-- One of our CI runners currently checks parts of FLINT for an extended list of warnings. Extend this check to cover the whole of FLINT.
+- Upload more files to FLINT website, solving issues such as [#2022](https://github.com/flintlib/flint/issues/2022)
+- Create issue templates for Github [#2056](https://github.com/flintlib/flint/issues/2056)
+- Dynamically check for compiler pragmas when configuring and use them accordingly, hence allowing older compilers to compile FLINT [#2127](https://github.com/flintlib/flint/issues/2127)
+- Use temporary Nemo branch for our CI [#2197](https://github.com/flintlib/flint/pull/2197)
+- State license of FLINT on website more explicit [flintwebpage#12](https://github.com/flintlib/flintwebpage/pull/12)
+- Start on macrofying docstrings [#2216](https://github.com/flintlib/flint/pull/2216)
 
 ## Interfaces
 
@@ -30,6 +31,7 @@ People: Albin, Fredrik, Lars, Tom, ...
   - Upstream issues / missing functions found in Nemo.jl; remove workarounds there for things that have been fixed already
     - [Nemo.jl#1966](https://github.com/Nemocas/Nemo.jl/pull/1996): Remove workaround for [flint#1261](https://github.com/flintlib/flint/pull/1261).
     - [Nemo.jl#1997](https://github.com/Nemocas/Nemo.jl/pull/1997): Slightly improve performance of `fq_default` ctx type distinctions.
+    - [Nemo.jl#1999](https://github.com/Nemocas/Nemo.jl/pull/1999): Push matrix changes in FLINT to Nemo
     - [Nemo.jl#2004](https://github.com/Nemocas/Nemo.jl/pull/2004): Simplify `transpose(::FqMatrix)` using [flint#2203](https://github.com/flintlib/flint/pull/2189).
     - [Nemo.jl#2005](https://github.com/Nemocas/Nemo.jl/pull/2005): Improve `^(::ZZModMatrix, ::Int)` using [flint#2189](https://github.com/flintlib/flint/pull/2189).
     - [Nemo.jl#2006](https://github.com/Nemocas/Nemo.jl/pull/2006): Remove workaround for [flint#2102](https://github.com/flintlib/flint/pull/2102).
