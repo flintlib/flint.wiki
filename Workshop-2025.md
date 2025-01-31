@@ -55,7 +55,9 @@ People: Marc, Fredrik, Ricardo
 
 People: Jean, Fredrik
 
-- Review #2182
+- Worked on [#2182](https://github.com/flintlib/flint/pull/2182)
+- Wrote profile programs for the key functions acb_theta_ql_setup and acb_theta_ql_exact, and observed some regressions compared to the current code. Then worked on suppressing them.
+- Presented the features of acb_theta.h and what will be improved once the PR is merged.
 
 ## New features
 
