@@ -52,7 +52,7 @@ People: Albin, Fredrik, Lars, Tom, ...
 People: Marc, Fredrik, Ricardo
 
 - Worked on divide-and-conquer evaluation code for solutions of linear ODEs with polynomial coefficients (Marc, https://github.com/flintlib/flint/pull/2186)
-- Discussed the API Flint should offer for this feature and more generally for working with ODEs with polynomial coefficients (Albin, Fredrik, Marc, Pascal, Ricardo, https://github.com/flintlib/flint/pull/1881)
+- Discussed the API Flint should offer for this feature and more generally for working with ODEs with polynomial coefficients (Albin, Fredrik, Marc, Pascal, Ricardo, https://github.com/flintlib/flint/issues/1881)
 
 ## Theta functions
 
