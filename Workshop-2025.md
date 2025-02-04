@@ -24,6 +24,7 @@ People: Albin
 People: Albin, Fredrik, Lars, Tom, ...
 
 - Sage interface
+  - Discussed options for interoperability between Python-Flint and SageMath (Marc, Oscar)
 
 - Perhaps write a tool that helps downstream projects to write wrappers for structs and basic functions (see https://github.com/Nemocas/Nemo.jl/issues/1812). Would also be useful for SageMath, python-flint, PARI/GP, ...
 
@@ -50,8 +51,8 @@ People: Albin, Fredrik, Lars, Tom, ...
 
 People: Marc, Fredrik, Ricardo
 
-- Discuss and continue WIP in #2186
-- More generally #1881
+- Worked on divide-and-conquer evaluation code for solutions of linear ODEs with polynomial coefficients (Marc, https://github.com/flintlib/flint/pull/2186)
+- Discussed the API Flint should offer for this feature and more generally for working with ODEs with polynomial coefficients (Albin, Fredrik, Marc, Pascal, Ricardo, https://github.com/flintlib/flint/pull/1881)
 
 ## Theta functions
 
