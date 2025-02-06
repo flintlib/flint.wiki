@@ -73,7 +73,7 @@ People: Fredrik, Lars, Ricardo
 
 - Matrix powering [#2189](https://github.com/flintlib/flint/pull/2189)
 - Matrix functions and scalar powers [#2198](https://github.com/flintlib/flint/pull/2198)
-- Port modular polynomial composition and powering from finite fields to ``gr_poly`` [#2190](https://github.com/flintlib/flint/pull/2190), #2222 (https://github.com/flintlib/flint/pull/2222)
+- Port modular polynomial composition and powering from finite fields to ``gr_poly`` [#2190](https://github.com/flintlib/flint/pull/2190), [#2222](https://github.com/flintlib/flint/pull/2222)
 - Add scalar addition and multiplication for ``gr_poly`` [#2191](https://github.com/flintlib/flint/pull/2191), [#2194](https://github.com/flintlib/flint/pull/2194)
 - Optimize ``gr_mat_transpose`` and use in other modules [#2203](https://github.com/flintlib/flint/pull/2203), [#2229](https://github.com/flintlib/flint/pull/2229)
 - Fix invalid write in ``_gr_nmod_vec_reciprocals`` [#2206](https://github.com/flintlib/flint/pull/2206)
