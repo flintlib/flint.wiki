@@ -10,7 +10,7 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 ## Streamlining, automating and maintaining FLINT
 
-People: Albin
+People: Albin, Fredrik
 
 - Upload more files to FLINT website, solving issues such as [#2022](https://github.com/flintlib/flint/issues/2022)
 - Create issue templates for Github [#2056](https://github.com/flintlib/flint/issues/2056)
@@ -18,6 +18,8 @@ People: Albin
 - Use temporary Nemo branch for our CI [#2197](https://github.com/flintlib/flint/pull/2197)
 - State license of FLINT on website more explicit [flintwebpage#12](https://github.com/flintlib/flintwebpage/pull/12)
 - Start on macrofying docstrings [#2216](https://github.com/flintlib/flint/pull/2216)
+- Speed up some long tests [#2195](https://github.com/flintlib/flint/pull/2195)
+- Tell compiler to optimize for code size in select files [#2202](https://github.com/flintlib/flint/pull/2202)
 
 ## Interfaces
 
@@ -61,6 +63,15 @@ People: Jean, Fredrik
 - Worked on [#2182](https://github.com/flintlib/flint/pull/2182)
 - Wrote profile programs for the key functions acb_theta_ql_setup and acb_theta_ql_exact, and observed some regressions compared to the current code. Then worked on suppressing them.
 - Presented the features of acb_theta.h and what will be improved once the PR is merged.
+
+## Generics
+
+People: Fredrik, Lars, Ricardo
+
+- Matrix powering [#2189](https://github.com/flintlib/flint/pull/2189)
+- Matrix functions and scalar powers [#2198](https://github.com/flintlib/flint/pull/2198)
+- Port modular polynomial composition from finite fields to ``gr_poly`` [#2190](https://github.com/flintlib/flint/pull/2190)
+- Add scalar addition and multiplication for ``gr_poly`` [#2191](https://github.com/flintlib/flint/pull/2191), [#2194](https://github.com/flintlib/flint/pull/2194)
 
 ## New features
 
