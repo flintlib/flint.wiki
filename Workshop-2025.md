@@ -6,11 +6,11 @@ https://flintlib.github.io/workshop2025.html
 
 https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
-# Possible topics
+# Topics
 
 ## Streamlining, automating and maintaining FLINT
 
-People: Albin, Fredrik
+People: Albin, Fredrik, Ricardo
 
 - Upload more files to FLINT website, solving issues such as [#2022](https://github.com/flintlib/flint/issues/2022)
 - Create issue templates for Github [#2056](https://github.com/flintlib/flint/issues/2056)
@@ -20,6 +20,9 @@ People: Albin, Fredrik
 - Start on macrofying docstrings [#2216](https://github.com/flintlib/flint/pull/2216)
 - Speed up some long tests [#2195](https://github.com/flintlib/flint/pull/2195)
 - Tell compiler to optimize for code size in select files [#2202](https://github.com/flintlib/flint/pull/2202)
+- Introduce macros for pragmas [#2205](https://github.com/flintlib/flint/pull/2205)
+- Fix memory leaks and UBs reported by address sanitizer [#2213](https://github.com/flintlib/flint/pull/2213), [#2220](https://github.com/flintlib/flint/pull/2220)
+- Re-enable default warning -Wmaybe-uninitialized [#2230](https://github.com/flintlib/flint/pull/2230)
 
 ## Interfaces
 
@@ -70,13 +73,19 @@ People: Fredrik, Lars, Ricardo
 
 - Matrix powering [#2189](https://github.com/flintlib/flint/pull/2189)
 - Matrix functions and scalar powers [#2198](https://github.com/flintlib/flint/pull/2198)
-- Port modular polynomial composition from finite fields to ``gr_poly`` [#2190](https://github.com/flintlib/flint/pull/2190)
+- Port modular polynomial composition and powering from finite fields to ``gr_poly`` [#2190](https://github.com/flintlib/flint/pull/2190), #2222 (https://github.com/flintlib/flint/pull/2222)
 - Add scalar addition and multiplication for ``gr_poly`` [#2191](https://github.com/flintlib/flint/pull/2191), [#2194](https://github.com/flintlib/flint/pull/2194)
+- Optimize ``gr_mat_transpose`` and use in other modules [#2203](https://github.com/flintlib/flint/pull/2203), [#2229](https://github.com/flintlib/flint/pull/2229)
+- Fix invalid write in ``_gr_nmod_vec_reciprocals`` [#2206](https://github.com/flintlib/flint/pull/2206)
+- Fix various missing normalisations for nonintegral domains in ``gr_poly`` [#2223](https://github.com/flintlib/flint/pull/2223)
+- Refactor rref and nullspace code and use generics in other modules [#2221](https://github.com/flintlib/flint/pull/2221)
+- Support generic objects in ``flint_printf`` [#2226](https://github.com/flintlib/flint/pull/2226)
 
 ## New features
 
 Some ideas for self-contained new features that could reasonably be implemented during the workshop:
 
+* Ball arithmetic with bounded precision [#2212](https://github.com/flintlib/flint/issues/2212)
 * Sparse linear algebra (rebase PR from last workshop, #1845)
 * Quasilinear power series composition (#1911)
 * Factoring over number fields (#1601)
