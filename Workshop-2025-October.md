@@ -14,6 +14,7 @@ People: Vincent, Fredrik, Albin
 
 * Faster and sparser construction of irreducible polynomials over GF(p) [#2417](https://github.com/flintlib/flint/pull/2417)
 * Add fast nmod_vec_invert: [#2432](https://github.com/flintlib/flint/pull/2432)
+* Preconditioned modular multiplication for nmod_poly [#2444](https://github.com/flintlib/flint/pull/2444)
 
 ## Polynomial root-finding
 
