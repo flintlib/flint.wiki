@@ -47,3 +47,16 @@ People: Marc
 
 * Some progress on the implementation of error bounds (part of [#2186](https://github.com/flintlib/flint/pull/2186))
 
+## Maintenance
+
+People: Albin, Fredrik
+
+* Provide `inlines.c` for `acb_theta` [#2413](https://github.com/flintlib/flint/issues/2413)
+* Trigger CI only when necessary [#2433](https://github.com/flintlib/flint/pull/2433)
+* Test documentation on CI without building PDF on pull requests [#2435](https://github.com/flintlib/flint/pull/2435)
+* Fix some compiler warnings [#2429](https://github.com/flintlib/flint/pull/2429)
+* Push `-Wmissing-prototypes` by default to CFLAGS [#2438](https://github.com/flintlib/flint/pull/2438)
+* General CI updates [#2453](https://github.com/flintlib/flint/pull/2453), [#2454](https://github.com/flintlib/flint/pull/2454), [#2463](https://github.com/flintlib/flint/pull/2463) (and more incoming)
+* Fix inline assembly for x86 processors [#2460](https://github.com/flintlib/flint/pull/2460)
+* Fix linking of symbol `d_randtest` in tests as this messes with static libraries [#2459](https://github.com/flintlib/flint/pull/2459)
+* Declare a lot of internal functions as `static`, and (temporarily) declare some other internal functions in `*/impl.h` headers [#2452](https://github.com/flintlib/flint/pull/2452)
