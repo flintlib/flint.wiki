@@ -10,11 +10,14 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 ## Mod p arithmetic (small-prime FFTs etc.)
 
-People: Vincent, Fredrik, Albin
+People: Vincent, Fredrik, Albin, Dimitri, Maël
 
 * Faster and sparser construction of irreducible polynomials over GF(p) [#2417](https://github.com/flintlib/flint/pull/2417)
 * Add fast nmod_vec_invert: [#2432](https://github.com/flintlib/flint/pull/2432)
 * Preconditioned modular multiplication for nmod_poly [#2444](https://github.com/flintlib/flint/pull/2444)
+* First version on multipoint evaluation at points in geometric progression close to ready [#2449](https://github.com/flintlib/flint/pull/2449)
+* Many additions of randomisation functions [#2448](https://github.com/flintlib/flint/pull/2448), [#2430](https://github.com/flintlib/flint/pull/2430)
+* First version of truncated FFT in n_fft in progress, [#2107](https://github.com/flintlib/flint/pull/2107) will be updated soon
 
 ## Polynomial root-finding
 
