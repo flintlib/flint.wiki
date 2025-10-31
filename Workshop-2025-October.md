@@ -30,9 +30,17 @@ People: Rubén, Fredrik
 
 ## Generic polynomials
 
-People: Ricardo, Fredrik
+People: Ricardo, Fredrik, Marc
 
 * Complex multiplication for generics and fmpzi [#2440](https://github.com/flintlib/flint/pull/2440)
 * Kronecker substitution multiplication for ``gr_poly`` with polynomial coefficients [#2441](https://github.com/flintlib/flint/pull/2441)
 * Add ``gr_mpoly_derivative`` and ``gr_mpoly_integral`` [#2431](https://github.com/flintlib/flint/pull/2431)
+* Access to generator names [#2314](https://github.com/flintlib/flint/pull/2314)
+* Minor fixes [#2450](https://github.com/flintlib/flint/pull/2450)
+
+## Ordinary differential equations
+
+People: Marc
+
+* Some progress on the implementation of error bounds (part of [#2186](https://github.com/flintlib/flint/pull/2186))
 
