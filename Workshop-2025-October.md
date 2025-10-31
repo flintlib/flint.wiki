@@ -60,3 +60,4 @@ People: Albin, Fredrik
 * Fix inline assembly for x86 processors [#2460](https://github.com/flintlib/flint/pull/2460)
 * Fix linking of symbol `d_randtest` in tests as this messes with static libraries [#2459](https://github.com/flintlib/flint/pull/2459)
 * Declare a lot of internal functions as `static`, and (temporarily) declare some other internal functions in `*/impl.h` headers [#2452](https://github.com/flintlib/flint/pull/2452)
+* Started investigating issue [#2340](https://github.com/flintlib/flint/pull/2340)
