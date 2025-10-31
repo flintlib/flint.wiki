@@ -47,6 +47,11 @@ People: Marc
 
 * Some progress on the implementation of error bounds (part of [#2186](https://github.com/flintlib/flint/pull/2186))
 
+## Arb
+
+People: Joel
+* Improve `arb_min/max/minmax` for non-overlapping input [#2456](https://github.com/flintlib/flint/pull/2456)
+
 ## Maintenance
 
 People: Albin, Fredrik
