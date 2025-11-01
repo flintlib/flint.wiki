@@ -53,6 +53,12 @@ People: Marc
 People: Joel
 * Improve `arb_min/max/minmax` for non-overlapping input [#2456](https://github.com/flintlib/flint/pull/2456)
 
+## Miscellaneous
+
+People: Ricardo
+
+* Add ``jet_poly`` example with total derivative [#2451](https://github.com/flintlib/flint/pull/2451)
+
 ## Maintenance
 
 People: Albin, Fredrik
