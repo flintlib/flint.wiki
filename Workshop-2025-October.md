@@ -39,6 +39,7 @@ People: Ricardo, Fredrik, Marc
 * Kronecker substitution multiplication for ``gr_poly`` with polynomial coefficients [#2441](https://github.com/flintlib/flint/pull/2441)
 * Add ``gr_mpoly_derivative`` and ``gr_mpoly_integral`` [#2431](https://github.com/flintlib/flint/pull/2431)
 * Access to generator names [#2314](https://github.com/flintlib/flint/pull/2314)
+* Add ``_gr_mpoly_normalise`` to remove zero coefficients [#2439](https://github.com/flintlib/flint/pull/2439)
 * Minor fixes [#2450](https://github.com/flintlib/flint/pull/2450)
 
 ## Ordinary differential equations
