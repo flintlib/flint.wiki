@@ -57,7 +57,7 @@ People: Joel
 
 People: Ricardo
 
-* Add ``jet_poly`` example with total derivative [#2451](https://github.com/flintlib/flint/pull/2451)
+* Add ``jet_poly`` example with total derivative [#2451](https://github.com/flintlib/flint/pull/2451) (draft)
 
 ## Maintenance
 
