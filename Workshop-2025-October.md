@@ -16,7 +16,7 @@ People: Vincent, Fredrik, Albin, Dimitri, Maël
 * Add fast nmod_vec_invert: [#2432](https://github.com/flintlib/flint/pull/2432)
 * Preconditioned modular multiplication for nmod_poly [#2444](https://github.com/flintlib/flint/pull/2444)
 * First version of multipoint evaluation at points in geometric progression for `nmod_poly`: close to ready [#2449](https://github.com/flintlib/flint/pull/2449)
-* Many additions of randomisation functions [#2448](https://github.com/flintlib/flint/pull/2448), [#2430](https://github.com/flintlib/flint/pull/2430)
+* Many additions of randomisation functions [#2448](https://github.com/flintlib/flint/pull/2448), [#2430](https://github.com/flintlib/flint/pull/2430), minor documentation improvements [#2425](https://github.com/flintlib/flint/pull/2425)
 * First version of truncated FFT in `n_fft` in progress, [#2107](https://github.com/flintlib/flint/pull/2107) will be updated soon
 
 ## Polynomial root-finding
