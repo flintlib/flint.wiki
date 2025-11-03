@@ -55,9 +55,16 @@ People: Joel
 
 ## Miscellaneous
 
-People: Ricardo
+People: Ricardo, Andrii
 
 * Add ``jet_poly`` example with total derivative [#2451](https://github.com/flintlib/flint/pull/2451) (draft)
+* Add ``fmpz_mod_mpoly_set_fmpz_mpoly`` and ``fmpz_mod_mpoly_get_fmpz_mpoly`` [#2445](https://github.com/flintlib/flint/pull/2445)
+
+## Ideals and Gröbner bases
+
+People: Andrii
+
+* Add ``fmpz_mod_mpoly_buchberger_naive`` [#2445](https://github.com/flintlib/flint/pull/2445)
 
 ## Maintenance
 
