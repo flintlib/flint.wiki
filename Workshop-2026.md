@@ -10,9 +10,10 @@ https://sagemath.zulipchat.com/#narrow/stream/408539-flint
 
 ## p-adic numbers
 
-People: Fredrik
+People: Fredrik, Rubén
 
 * Radix-based p-adics: https://github.com/flintlib/flint/pull/2719
+* Floating point p-adics
 
 ## Numerics
 
