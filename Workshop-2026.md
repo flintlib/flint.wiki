@@ -27,6 +27,9 @@ People: Fredrik, Marc
 People: Lars
 
 * Using `flint_vsnprintf` in Nemo: https://github.com/Nemocas/Nemo.jl/pull/2317
+* Update some docs about Antic and Calcium: https://github.com/Nemocas/Nemo.jl/pull/2318
+* Wrapping improvements for `QQMatrix`: https://github.com/Nemocas/Nemo.jl/pull/2319
+* Simplify Type-Ptr-Ref union definitions: https://github.com/Nemocas/Nemo.jl/pull/2320
 
 ## New interfaces in python-flint
 
