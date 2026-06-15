@@ -17,9 +17,10 @@ People: Fredrik, Rubén
 
 ## Numerics
 
-People: Fredrik
+People: Fredrik, Marc
 
 * Secondary zeta function: https://github.com/flintlib/flint/pull/2717
+* ODEs: https://github.com/flintlib/flint/pull/2186
 
 ## Nemo integration
 
