@@ -26,6 +26,8 @@ People: Fredrik, Marc
 
 People: Lars
 
+* Using `flint_vsnprintf` in Nemo: https://github.com/Nemocas/Nemo.jl/pull/2317
+
 ## New interfaces in python-flint
 
 People: Oscar, Fredrik
