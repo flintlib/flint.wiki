@@ -23,3 +23,11 @@ People: Fredrik
 ## Nemo integration
 
 People: Lars
+
+## New interfaces in python-flint
+
+People: Oscar, Fredrik
+
+## Using meson for building FLINT
+
+People: Oscar, Albin
