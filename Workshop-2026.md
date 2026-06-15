@@ -19,3 +19,7 @@ People: Fredrik
 People: Fredrik
 
 * Secondary zeta function: https://github.com/flintlib/flint/pull/2717
+
+## Nemo integration
+
+People: Lars
